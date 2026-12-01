@@ -63,7 +63,7 @@ for k in KARARLAR:
     h = f"""<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8"><style>{CSS}</style></head><body>
 <div class="ph" style="background-image:url('{img}')"></div><div class="glow"></div><div class="sec">§</div><div class="frame"></div>
 <div class="top"><div class="wm"><b>DESE</b><small>HUKUK VE DANIŞMANLIK</small></div><div class="chip">KARAR BÜLTENİ</div></div>
-<div class="body"><div class="alan">{e(k['alan'])}</div><h1 style="font-size:{fs(k['baslik'])}px">{e(k['baslik']).replace('3. kişi','3.&nbsp;kişi')}</h1></div>
+<div class="body"><div class="alan">{e(k.get('etiket', k['alan']))}</div><h1 style="font-size:{fs(k['baslik'])}px">{e(k['baslik']).replace('3. kişi','3.&nbsp;kişi')}</h1></div>
 <div class="kart"><div class="m">{e(mah)}</div><div class="g"><div><span>ESAS</span><strong>{kn['esas']}</strong></div><div><span>KARAR</span><strong>{kn['karar']}</strong></div><div><span>TARİH</span><strong>{kn['tarih']}</strong></div></div></div>
 <div class="alt"><span>Değerlendirmenin tamamı</span><b>desehukuk.com/kararlar</b></div>{TAP}
 </body></html>"""

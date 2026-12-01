@@ -204,4 +204,37 @@ KARARLAR = [
  "ilgili": [["/makaleler/muris-muvazaasi-tapu-iptal.html", "Muris muvazaası nedeniyle tapu iptali"]],
  "wa": "miras ve tapu iptali",
 },
+{
+ "slug": "uyusturucu-telefon-sifresi-etkin-pismanlik",
+ "alan": "Ceza Hukuku",
+ "img": "kelepce.jpg",
+ "yayin": "2026-12-01",
+ "etiket": "Ceza Hukuku · TCK 192/3",
+ "baslik": "Telefon şifresini vermek, suçun ortaya çıkmasına yardım sayılabilir ve cezayı yarı yarıya düşürebilir.",
+ "aciklama": "İstanbul BAM 36. Ceza Dairesi: Telefon şifresini rızasıyla vererek kendi suçunun ortaya çıkmasına yardım eden sanığa TCK 192/3 uygulanmalı; tutanakta yazmasa da şifrenin sanıktan alındığı kabul edilmelidir.",
+ "kunye": {"mahkeme": "İstanbul Bölge Adliye Mahkemesi 36. Ceza Dairesi", "esas": "2026/2196", "karar": "2026/1653", "tarih": "10.07.2026", "sonuc": "Düzelterek esastan ret, oy birliği, temyiz yolu açık", "id": None},
+ "soz_basligi": "Bölge adliye mahkemesi ne dedi?",
+ "kaynak_notu": "Kararın künyesi ve alıntılar İstanbul Bölge Adliye Mahkemesi 36. Ceza Dairesinin karar metninden aynen aktarılmıştır",
+ "olay": [
+  "Hakkında herhangi bir ihbar bulunmayan sanık, bina numaralarına bakarak tedirgin şekilde yürüdüğü için kolluk tarafından şüphe üzerine durduruldu. Üst aramasında kullanım sınırında kalan, 4,3 ve 1 gram gelen esrar ele geçti. Ardından sanığın cep telefonuna şifresiyle girildi; mesaj kayıtlarından, sanığın yazışmalarda yer alan konumlara belirli miktar ve türde uyuşturucu madde götürdüğü tespit edildi.",
+  "İstanbul 7. Ağır Ceza Mahkemesi sanığı uyuşturucu madde ticareti suçundan mahkûm etti. Mahkeme, olayın özellikleri ve dosya kapsamına göre TCK 192/3'teki etkin pişmanlık koşullarının oluşmadığını kabul ederek bu yönden indirim yapmadı; yalnızca takdiri indirim uygulayarak 12 yıl 6 ay hapis ve 125.000 TL adli para cezasına hükmetti. Sanık müdafii kararı istinaf etti."
+ ],
+ "alinti": [
+  "Bu haliyle sanığın cep telefonu şifresini rızasıyla vererek (evrak içerisindeki tutanaklarda cep telefonu şifresinin ne şekilde elde edildiği belirtilmemekle birlikte, doğal olarak sanığın belirtmesi üzerine altı haneli şifrenin elde edildiğinin kabulü gerekmektedir) kendi suçunun ortaya çıkmasına hizmet ve yardım etmesi nedeniyle hakkında etkin pişmanlık hükümlerinin uygulanması gerektiği halde, sanık hakkında 5237 Sayılı TCK'nın 192/3. maddesi hükümleri uygulanmayarak fazla cezaya hükmedilmesinin yasaya aykırı olduğu değerlendirilmiş...",
+  "Sanık ... kendi suçunun meydana çıkmasına yardım ettiği anlaşıldığından 5237 Sayılı TCK'nın 192/3. maddesi gereğince cezası takdiren 1/2 oranında indirilerek..."
+ ],
+ "anlam": [
+  "TCK'nın 192/3. maddesine göre uyuşturucu suçları resmi makamlarca haber alındıktan sonra gönüllü olarak suçun meydana çıkmasına hizmet ve yardım eden kişinin cezası, yardımın niteliğine göre dörtte birden yarısına kadar indirilir. Bu dosyada sanık hakkında bir ihbar yoktu ve üzerinden yalnızca kullanım sınırında esrar çıkmıştı; ticaret suçunu ortaya koyan deliller telefondaki mesajlardan elde edildi. Daire, telefona sanığın verdiği şifreyle girildiğini ve suçun bu sayede ortaya çıktığını kabul ederek indirimi en üst oranda, yarı oranında uyguladı. Sonuçta hapis cezası 12 yıl 6 aydan 6 yıl 3 aya, adli para cezası 125.000 TL'den 62.500 TL'ye indi.",
+  "Kararın en dikkat çekici yönü ispata ilişkindir: Tutanaklarda şifrenin nasıl elde edildiği yazmıyordu. Daire bu eksikliği sanığın aleyhine yorumlamadı; altı haneli bir şifrenin ancak sanığın söylemesiyle elde edilebileceğini kabul etti. Yani kolluk tutanağındaki bir boşluk, sanığın etkin pişmanlıktan yararlanmasının önüne geçmedi. Daire ayrıca bu hatayı, başka bir araştırmaya gerek olmadığı için duruşma açmadan, CMK'nın 280/1-c maddesi uyarınca hükmü düzelterek giderdi.",
+  "Daire, gerekçesinde Yargıtay 8. Ceza Dairesinin 17.11.2025 tarihli, 2024/20935 E., 2025/8901 K. sayılı kararına da dayandı. Yargıtay o kararda, telefon şifresini rızasıyla veren ve yazışmalara bu sayede ulaşılan sanık hakkında TCK 192/3'ü uygulayan bir bölge adliye mahkemesi kararını onamıştı. İncelediğimiz karar temyiz yolu açık olarak verildiğinden, Yargıtay'ın vereceği karar ayrıca takip edilmelidir."
+ ],
+ "dikkat": [
+  "Şüpheli veya sanığın telefon şifresini verme yükümlülüğü yoktur. Şifreyi vermek, sonuçları müdafi ile birlikte değerlendirilmesi gereken bir savunma tercihidir; bu karar o tercihin cezaya nasıl yansıyabileceğini gösteriyor.",
+  "Şifre verildiyse, bunun kim tarafından ve hangi aşamada verildiğinin ifade ve tutanaklara açıkça geçirilmesini isteyin. Bu kayıt, ilerleyen aşamalarda etkin pişmanlık talebinin dayanağı olur.",
+  "İndirim oranı yardımın niteliğine göre dörtte bir ile yarı arasında belirlenir. Başka delil bulunmaması ve suçun yalnızca bu yardımla ortaya çıkması gibi durumlar, yüksek oranda indirim için ileri sürülmelidir.",
+  "İlk derece mahkemesi etkin pişmanlık indirimini uygulamadıysa, istinaf dilekçesinde bu talep ayrı ve gerekçeli bir başlık altında ileri sürülmelidir."
+ ],
+ "ilgili": [["/kararlar/uyusturucu-telefon-gorusmesi-tek-basina-delil-degil.html", "Yalnızca telefon görüşmesiyle uyuşturucu ticaretinden mahkûmiyet kurulamaz"], ["/makaleler/tck-188-191-ayrimi.html", "Uyuşturucu ticareti ile kullanma suçu arasındaki fark"], ["/makaleler/tutuklamaya-itiraz-tahliye.html", "Tutuklamaya itiraz ve tahliye"]],
+ "wa": "uyuşturucu dosyası ve etkin pişmanlık",
+},
 ]

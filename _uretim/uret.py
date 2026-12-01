@@ -38,7 +38,9 @@ GATE = '''<script>(function(){try{if(/[?&]onizleme/.test(location.search))return
 def sayfa(k):
     url = f"https://desehukuk.com/kararlar/{k['slug']}.html"
     kn = k['kunye']
-    kaynak = f"https://mevzuat.adalet.gov.tr/ictihat/{kn['id']}"
+    kaynak = f"https://mevzuat.adalet.gov.tr/ictihat/{kn['id']}" if kn.get('id') else None
+    kaynak_html = f'<div class="alt"><a href="{kaynak}" target="_blank" rel="noopener">Resmi metin ↗</a></div>' if kaynak else ''
+    not_kaynak = k.get('kaynak_notu', "Kararın künyesi ve alıntılar Yargıtay'ın resmi içtihat metninden aynen aktarılmıştır")
     atif = f"{kn['mahkeme'].split(' (')[0]}, {kn['tarih']} tarihli, {kn['esas']} E., {kn['karar']} K."
     ld = {"@context":"https://schema.org","@type":"Article","headline":k['baslik'],"description":k['aciklama'],"inLanguage":"tr",
           "datePublished":k['yayin'],"image":f"https://desehukuk.com/assets/img/{k['img']}",
@@ -83,12 +85,12 @@ def sayfa(k):
 <div class="ust">KARAR KÜNYESİ</div>
 <h4>{e(kn['mahkeme'].split(' (')[0])}</h4>
 <div class="g"><div><span>Esas</span><strong>{kn['esas']}</strong></div><div><span>Karar</span><strong>{kn['karar']}</strong></div><div><span>Tarih</span><strong>{kn['tarih']}</strong></div></div>
-<div class="alt"><a href="{kaynak}" target="_blank" rel="noopener">Resmi metin ↗</a></div>
+{kaynak_html}
 </div>
 
 <h2>Olay</h2>''')
     for x in k['olay']: p.append(f"<p>{e(x)}</p>")
-    p.append("<h2>Yargıtay ne dedi?</h2>")
+    p.append(f"<h2>{e(k.get('soz_basligi', 'Yargıtay ne dedi?'))}</h2>")
     for x in k['alinti']: p.append(f"<blockquote>“{e(x)}”</blockquote>")
     p.append("<h2>Ne anlama geliyor?</h2>")
     for x in k['anlam']: p.append(f"<p>{e(x)}</p>")
@@ -96,7 +98,7 @@ def sayfa(k):
     p.append(f'''<div class="cta">Benzer bir durumla karşı karşıyaysanız dosyanızı birlikte değerlendirelim.<br><a href="https://wa.me/{WA_NO}?text={_q(msg)}" target="_blank" rel="noopener">WhatsApp ile yazın</a></div>''')
     if k.get('ilgili'):
         p.append('<p class="areas-link">İlgili içerikler: ' + ' · '.join(f'<a href="{u}">{e(t)}</a>' for u, t in k['ilgili']) + ' · <a href="/kararlar/">Tüm kararlar</a></p>')
-    p.append(f'''<p class="note">Kararın künyesi ve alıntılar Yargıtay'ın resmi içtihat metninden aynen aktarılmıştır; taraf bilgileri yer almamaktadır. Atıf: {e(atif)}. Bu yazı genel bilgilendirme amaçlıdır ve somut uyuşmazlıklar için hukuki mütalaa yerine geçmez.</p>
+    p.append(f'''<p class="note">{e(not_kaynak)}; taraf bilgileri yer almamaktadır. Atıf: {e(atif)}. Bu yazı genel bilgilendirme amaçlıdır ve somut uyuşmazlıklar için hukuki mütalaa yerine geçmez.</p>
 <p class="telif">© DESE Hukuk ve Danışmanlık. Bu yazının tamamı veya bir kısmı kaynak gösterilmeden kullanılamaz.</p>
 
 </div></article>
@@ -142,7 +144,7 @@ def index():
 <main class="tool"><div class="wrap">
 <div class="filtre" id="filtre"></div>
 <div class="tools kl" id="liste"></div>
-<p class="disc">Kararların künyeleri ve alıntıları Yargıtay'ın resmi içtihat metinlerinden alınmıştır. Bülten genel bilgilendirme amaçlıdır; somut durumunuz için bizimle iletişime geçebilirsiniz.</p>
+<p class="disc">Kararların künyeleri ve alıntıları resmi karar metinlerinden alınmıştır. Bülten genel bilgilendirme amaçlıdır; somut durumunuz için bizimle iletişime geçebilirsiniz.</p>
 </div></main>
 {FOOTER}
 <script>
