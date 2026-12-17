@@ -5,16 +5,16 @@
  * AYLIK (TÜİK her ayın 3'ünde açıklar):
  *   tufe12 listesine yeni ayı ekle, tufeSonAy ve guncelleme alanlarını değiştir.
  *   Anahtar = kira artışının UYGULANDIĞI ay (verinin ait olduğu aydan bir sonraki ay).
- *   Örnek: Ekim 2026 TÜFE verisi (12 aylık ortalama %31,23) -> "2026-11": 31.23
+ *   Örnek: Ekim 2026 TÜFE verisi (12 aylık ortalama %31,23) -> "2026-11": 31.23, "2026-12": 31.13
  *
  * YILLIK (AAÜT her yıl Kasım civarı Resmî Gazete'de yayımlanır):
  *   aaut bloğundaki tutarları ve tarife künyesini güncelle.
  */
 window.DESE_VERI = {
-  guncelleme: "2026-11-19",
+  guncelleme: "2026-12-17",
 
   // TÜFE 12 aylık ortalamalara göre değişim (%), TBK m.344 tavanı
-  tufeSonAy: "2026-11",
+  tufeSonAy: "2026-12",
   tufe12: {
     "2024-01": 53.86, "2024-02": 54.72, "2024-03": 55.91, "2024-04": 57.50,
     "2024-05": 59.64, "2024-06": 62.51, "2024-07": 65.07, "2024-08": 65.93,
@@ -24,7 +24,7 @@ window.DESE_VERI = {
     "2025-09": 39.62, "2025-10": 38.36, "2025-11": 37.15, "2025-12": 35.91,
     "2026-01": 34.88, "2026-02": 33.98, "2026-03": 33.39, "2026-04": 32.82,
     "2026-05": 32.43, "2026-06": 32.24, "2026-07": 32.03, "2026-08": 31.90,
-    "2026-09": 31.79, "2026-10": 31.49, "2026-11": 31.23
+    "2026-09": 31.79, "2026-10": 31.49, "2026-11": 31.23, "2026-12": 31.13
   },
 
   // Konut kiralarında geçici %25 sınırı (TBK geçici m.1 ve 2): 11.06.2022 - 01.07.2024 (dahil)
